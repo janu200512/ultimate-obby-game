@@ -1,58 +1,44 @@
 
-# 🎮 Ultimate Obby – 3D Browser Game
 
-Welcome to **Ultimate Obby**, an exciting 3D obstacle course game designed for browser-based gameplay.
+# 🎮 Ultimate Obby
 
-## 🚀 About the Game
+### Realistic 3D Obstacle Course Game
 
-Ultimate Obby is a 3D obstacle course game prototype where players can experience an obstacle-based gaming environment.
+Welcome to Ultimate Obby! An exciting 3D obstacle course game designed for browser-based gaming.
 
-### ✨ Features
-- 3D browser-based game prototype
-- Obstacle course gameplay
-- Designed for web browsers
-- HTML-based game entry point
-- YouTube Playables development prototype
+## 🌐 Live Demo
+https://YOUR-GITHUB-USERNAME.github.io/ultimate-obby-game/
 
-## 🛠️ Technologies Used
+## ✨ Features
+- 3D obstacle course environment
+- Interactive gameplay
+- Browser-based gaming
+- Mobile and desktop compatibility
+- Challenging obstacle course
 
+## 🛠️ Technologies
 - HTML5
 - CSS3
 - JavaScript
-- Web-based game technology
+- 3D Web Technology
 
 ## 🎮 How to Play
-
-1. Open the game using the hosted game link.
+1. Open the game using the demo link.
 2. Wait for the game to load.
-3. Follow the on-screen instructions.
-4. Enjoy the gameplay!
-
-## 🌐 Play the Game
-
-**Game Link:** Coming Soon
+3. Follow the on-screen controls.
+4. Complete the obstacles and enjoy!
 
 ## 📂 Project Structure
 
-```text
-ultimate-obby-game/
-│
-├── index.html
-└── README.md
-```
+    ultimate-obby-game/
+    ├── index.html
+    └── README.md
 
-## 📱 Compatibility
-
-Designed for browser-based gameplay.
-
-## 🎯 Project Goal
-
-The goal of this project is to develop an engaging browser game prototype and explore publishing games on YouTube Playables.
+## 🎯 Project Objective
+To create an engaging 3D browser game and explore publishing games on YouTube Playables.
 
 ## 👨‍💻 Developer
-
-**Created by:** Jaanu
+**Jaanu**
 
 ## 📄 License
-
-This project is currently available for demonstration and development purposes.
+For personal development and demonstration purposes.
