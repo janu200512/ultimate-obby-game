@@ -27,12 +27,6 @@
 
 The game focuses on fun arcade-style gameplay with simple controls and browser-based accessibility.
 
-## 📸 Game Screenshot
-
-<p align="center">
-  <img src="ultimate-obby.png" width="800" alt="SKYBOUND Ultimate Obby Gameplay">
-</p>
-
 ## 🎮 Live Interactive Demo
 
 ### 🔗 Play the Game
