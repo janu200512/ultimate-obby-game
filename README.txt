@@ -1,12 +1,58 @@
-ULTIMATE OBBY — SKYFALL RUN
-Playable browser prototype.
 
-Run:
-- Open index.html in a modern browser with internet access (Three.js is loaded from jsDelivr).
-- For local testing, use a simple static web server or upload the folder to Netlify.
-Controls:
-- Desktop: A/D or arrow keys to move; Space to jump.
-- Mobile: on-screen arrows and JUMP; swipe horizontally to steer and swipe up to jump.
-Note:
-This is a prototype, not yet certified or integrated with the YouTube Playables SDK.
-Before submission, integrate the current official Playables SDK and test all required lifecycle, save, performance and content requirements.
+# 🎮 Ultimate Obby – 3D Browser Game
+
+Welcome to **Ultimate Obby**, an exciting 3D obstacle course game designed for browser-based gameplay.
+
+## 🚀 About the Game
+
+Ultimate Obby is a 3D obstacle course game prototype where players can experience an obstacle-based gaming environment.
+
+### ✨ Features
+- 3D browser-based game prototype
+- Obstacle course gameplay
+- Designed for web browsers
+- HTML-based game entry point
+- YouTube Playables development prototype
+
+## 🛠️ Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript
+- Web-based game technology
+
+## 🎮 How to Play
+
+1. Open the game using the hosted game link.
+2. Wait for the game to load.
+3. Follow the on-screen instructions.
+4. Enjoy the gameplay!
+
+## 🌐 Play the Game
+
+**Game Link:** Coming Soon
+
+## 📂 Project Structure
+
+```text
+ultimate-obby-game/
+│
+├── index.html
+└── README.md
+```
+
+## 📱 Compatibility
+
+Designed for browser-based gameplay.
+
+## 🎯 Project Goal
+
+The goal of this project is to develop an engaging browser game prototype and explore publishing games on YouTube Playables.
+
+## 👨‍💻 Developer
+
+**Created by:** Jaanu
+
+## 📄 License
+
+This project is currently available for demonstration and development purposes.
